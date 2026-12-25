@@ -7,10 +7,8 @@ An end-to-end data analytics project on 13 years of daily Bajaj Finserv (NSE: BA
 ## Dashboard
 
 ### Page 1: Price Overview
-![Page 1](images/Screenshot%202026-12-25%20174643.png)
-
-### Page 2: Risk and Volume Analysis
-![Page 2](images/Screenshot%202026-12-25%20174700.png)
+![Page 1](Bajaj-Finserve-Stock-Analysis/images/Screenshot%202026-12-25%20174643.png)
+![Page 2](Bajaj-Finserve-Stock-Analysis/images/Screenshot%202026-12-25%20174700.png)
 
 ## Dataset
 - Source: Kaggle, NSE daily stock data for BAJAJFINSV
